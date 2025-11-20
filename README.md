@@ -7,11 +7,6 @@ Python-Speech-Recognition
 This repository of basic examples on performing Speech Recognitionin Python using Google Speech Recognition Engine.
 
 
-The original article
--------------------------
-
-To see full article with explanation on source code from this repository **[Click here](https://kalebujordan.com/python-speech-recognition)**
-
 
 Getting started 🔧
 --------------------
@@ -20,7 +15,7 @@ just as shown below;
 
 ```bash
 # Clone this repository
-$ git clone https://github.com/Kalebu/Python-Speech-Recognition-
+$ git clone https://github.com/tarun-pala/Python-Speech-Recognition
 
 # Go into the repository
 $ cd Python-Speech-Recognition-
@@ -113,10 +108,3 @@ Give it a star
 --------------
 Did you find this information useful, then give it a star 
 
-
-Credits
------------
-All the credits to [kalebu](github.com/kalebu) 
-
-
-*The Only limits are the one you have set upon yourself @unkown*
